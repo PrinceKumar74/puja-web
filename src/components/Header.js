@@ -43,7 +43,7 @@ export default function Header({ committeeName }) {
     { name: "Chanda / QR", href: "#chanda" },
     { name: "Team", href: "#team" },
   ];
-
+  
   return (
     <header
       className={`relative w-full max-w-full overflow-x-clip bg-gradient-to-r from-amber-500 via-yellow-500 to-orange-500 text-white shadow-lg sticky top-0 z-50 transition-transform duration-300 ease-in-out ${
@@ -53,21 +53,22 @@ export default function Header({ committeeName }) {
       {/* Navbar */}
       <nav className="w-full max-w-5xl mx-auto px-3 sm:px-5 md:px-6 py-3">
         <div className="flex items-center justify-between gap-2">
-
+  
           <a
-            href="#"
+            href="#pandal"
             onClick={() => setMenuOpen(false)}
             className="min-w-0 flex-1 font-bold text-sm min-[375px]:text-base sm:text-lg md:text-xl truncate"
           >
             {committeeName}
           </a>
-
+  
           {/* Desktop Menu */}
           <div className="hidden md:flex items-center gap-5 lg:gap-7 text-sm font-semibold shrink-0">
             {navLinks.map((link) => (
               <a
                 key={link.name}
                 href={link.href}
+                onClick={() => setMenuOpen(false)}
                 className="hover:text-amber-100 transition"
               >
                 {link.name}
