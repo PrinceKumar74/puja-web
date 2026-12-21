@@ -2,7 +2,6 @@ import React, { useEffect, useRef, useState } from "react";
 import {
   MapPin,
   CalendarDays,
-  Users,
   Heart,
   Phone,
   Music2,
@@ -14,7 +13,6 @@ import {
   ArrowUpRight,
   IndianRupee,
   Crown,
-  CheckCircle2,
 } from "lucide-react";
 
 export default function Page1({ upiId, committeeName }) {
